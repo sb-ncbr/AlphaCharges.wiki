@@ -76,9 +76,11 @@ This information consists of the UniProt structure code, its number of atoms, Al
 * **Surface** (Figure 1, middle), in which the protein surface is coloured by partial atomic charges of the nearest atom.
 * **Ball & Stick** (Figure 1, right), in which the individual atoms are coloured according to their partial atomic charges.
 
-<img src="https://user-images.githubusercontent.com/58469162/218208145-600408ea-598e-4fee-adbd-31c702197d35.png" alt= “” width="250px">
-<img src="https://user-images.githubusercontent.com/58469162/218208458-3cd20d17-e410-4de2-9233-2836ee534e17.png" alt= “” width="250px">
-<img src="https://user-images.githubusercontent.com/58469162/218208535-0182bb11-459f-4459-9c43-ed73af5751a1.png" alt= “” width="250px">
+<br>
+<img src="https://user-images.githubusercontent.com/58469162/218208145-600408ea-598e-4fee-adbd-31c702197d35.png" alt= “” width="240px">
+<img src="https://user-images.githubusercontent.com/58469162/218208458-3cd20d17-e410-4de2-9233-2836ee534e17.png" alt= “” width="240px">
+<img src="https://user-images.githubusercontent.com/58469162/218208535-0182bb11-459f-4459-9c43-ed73af5751a1.png" alt= “” width="240px">
+<br>
 
 > Figure 1: Visualization of PIN5 protein partial atomic charges (UniProt code Q9FFD0): Cartoon mode (left), Surface mode (middle), Ball & Stick mode (right).
 
