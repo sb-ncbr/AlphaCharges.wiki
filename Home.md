@@ -72,14 +72,14 @@ This information consists of the UniProt structure code, its number of atoms, Al
 ## Visualization of the structure
 <img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px">
  integrates Mol* suite [Sehnal2021] to show the calculated charges. The user can select three charge visualisation modes: 
+
 * **Cartoon** (Figure 1, left), in which the color of individual amino acids is determined by the sum of charges on its atoms. 
 * **Surface** (Figure 1, middle), in which the protein surface is coloured by partial atomic charges of the nearest atom.
 * **Ball & Stick** (Figure 1, right), in which the individual atoms are coloured according to their partial atomic charges.
 
-<br>
-<img src="https://user-images.githubusercontent.com/58469162/218208145-600408ea-598e-4fee-adbd-31c702197d35.png" alt= “” width="240px">
-<img src="https://user-images.githubusercontent.com/58469162/218208458-3cd20d17-e410-4de2-9233-2836ee534e17.png" alt= “” width="240px">
-<img src="https://user-images.githubusercontent.com/58469162/218208535-0182bb11-459f-4459-9c43-ed73af5751a1.png" alt= “” width="240px">
+<img src="https://user-images.githubusercontent.com/58469162/218208145-600408ea-598e-4fee-adbd-31c702197d35.png" alt= “” width="250px">
+<img src="https://user-images.githubusercontent.com/58469162/218208458-3cd20d17-e410-4de2-9233-2836ee534e17.png" alt= “” width="250px">
+<img src="https://user-images.githubusercontent.com/58469162/218208535-0182bb11-459f-4459-9c43-ed73af5751a1.png" alt= “” width="250px">
 <br>
 
 > Figure 1: Visualization of PIN5 protein partial atomic charges (UniProt code Q9FFD0): Cartoon mode (left), Surface mode (middle), Ball & Stick mode (right).
