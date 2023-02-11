@@ -8,5 +8,5 @@
 * [Limitations](https://github.com/sb-ncbr/AlphaCharges/wiki#limitations)
 * [Browser compatibility
 ](https://github.com/sb-ncbr/AlphaCharges/wiki#browser-compatibility)
-* [Bug reporting](https://github.com/MergunFrimen/wiki#bug-reporting)
+* [Bug reporting](https://github.com/sb-ncbr/AlphaCharges/wiki#bug-reporting)
 * [References](https://github.com/sb-ncbr/AlphaCharges/wiki#references)
