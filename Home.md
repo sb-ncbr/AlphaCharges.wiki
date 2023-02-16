@@ -8,7 +8,7 @@
 
 # Overview
 
-**AlphaCharges** (<img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="80px">) is a web application providing a simple to use interface for calculation of partial atomic charges on protein structures predicted by the AlphaFold2 algorithm [Jumper2021] and deposited in the AlphaFoldDB database [Varadi2022]. The application consists of four pages: Main Page, the Calculation settings page, the Calculation progress page, and the Calculation results page.
+**AlphaCharges** (<img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px">) is a web application providing a simple to use interface for calculation of partial atomic charges on protein structures predicted by the AlphaFold2 algorithm [Jumper2021] and deposited in the AlphaFoldDB database [Varadi2022]. The application consists of four pages: Main Page, the Calculation settings page, the Calculation progress page, and the Calculation results page.
 
 # Main Page
 
