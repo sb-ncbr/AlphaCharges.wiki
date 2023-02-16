@@ -16,11 +16,8 @@ The main page allows uploading the chosen structure from AlphaFoldDB. The struct
 
 ![image](https://user-images.githubusercontent.com/58469162/218199163-019e9f89-4764-42b6-af88-c6f3191bb58c.png)
 
-The UniProt codes of the proteins can be obtained directly from AlphaFoldDB. Here, you can search for your protein, gene, or organism. Examples of UniProt codes, which are accepted by 
-<img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px">
-: A0A159JYF7, Q96247, F4HT52, or C0SV66. Using UniProt entry name (e.g., A0A159JYF7_9DIPT, AUX1_ARATH, F4HT52_ARATH) or UniProt accession number with identification of fragments (e.g., Q8WZ42-F1, Q8WZ42-F2) is not supported by 
-<img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px">
-.
+The UniProt codes of the proteins can be obtained directly from AlphaFoldDB. Here, you can search for your protein, gene, or organism. Examples of UniProt codes, which are accepted by **αCharges**: A0A159JYF7, Q96247, F4HT52, or C0SV66. Using UniProt entry name (e.g., A0A159JYF7_9DIPT, AUX1_ARATH, F4HT52_ARATH) or UniProt accession number with identification of fragments (e.g., Q8WZ42-F1, Q8WZ42-F2) is not supported by 
+**αCharges**.
 
 By clicking on the “Calculate charges” button, the computation of charges starts using the default settings (i.e., physiological pH 7.2 and AlphaFoldDB version 4). The user is redirected to the Calculation progress page.
 
@@ -70,8 +67,7 @@ This information consists of the UniProt structure code, its number of atoms, Al
 ![image](https://user-images.githubusercontent.com/58469162/218200140-43d8a667-23ff-4844-be56-c078446ab891.png)
 
 ## Visualization of the structure
-<img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px">
- integrates Mol* suite [Sehnal2021] to show the calculated charges. The user can select three charge visualisation modes: 
+**αCharges** integrates Mol* suite [Sehnal2021] to show the calculated charges. The user can select three charge visualisation modes: 
 
 * **Cartoon** (Figure 1, left), in which the color of individual amino acids is determined by the sum of charges on its atoms. 
 * **Surface** (Figure 1, middle), in which the protein surface is coloured by partial atomic charges of the nearest atom.
@@ -131,11 +127,11 @@ cmd.spectrum("partial_charge", "blue_white_red", "all", minimum=-1, maximum=1)
 
 # Limitations
 
-* <img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px"> cannot compute charges for AlphaFoldDB structures that contain errors caused by its prediction via the AlphaFold2 algorithm. For example, in the structure with UniProt code Q55GB6, the bond between atoms 269 and 270 goes through an aromatic ring of tyrosin. In this case, <img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px"> reports the following error message:
+* **αCharges** cannot compute charges for AlphaFoldDB structures that contain errors caused by its prediction via the AlphaFold2 algorithm. For example, in the structure with UniProt code Q55GB6, the bond between atoms 269 and 270 goes through an aromatic ring of tyrosin. In this case, **αCharges** reports the following error message:
 
 ![image](https://user-images.githubusercontent.com/58469162/218202921-4e74f0b1-4fee-49c9-8351-6332fe5e9f98.png)
 
-* <img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px"> cannot compute charges for structures that PROPKA3 wrongly protonates (e.g., the protonation produces carbon with five hydrogens bonded to it). The solution to these errors is now in process (see this [GitHub issue](https://github.com/Electrostatics/pdb2pqr/issues/304)). In this case, <img src="https://github.com/sb-ncbr/AlphaCharges/blob/50265b26f8748e4afa3b9d4619e8f04e83640b13/app/static/assets/logo.png" alt="AlphaCharges" width="60px"> reports the same error message as in the previous case.
+* **αCharges** cannot compute charges for structures that PROPKA3 wrongly protonates (e.g., the protonation produces carbon with five hydrogens bonded to it). The solution to these errors is now in process (see this [GitHub issue](https://github.com/Electrostatics/pdb2pqr/issues/304)). In this case, **αCharges** reports the same error message as in the previous case.
 
 # Browser compatibility
 
