@@ -139,7 +139,7 @@ cmd.spectrum("partial_charge", "blue_white_red", "all", minimum=-1, maximum=1)
 |---------|------------|--------|---------|------|--------|
 | Linux   | Fedora 37  | 110    | 109     | 110  | n/a    |
 | Windows | Windows 10 | 110    | 109     | 110  | n/a    |
-| MacOS   |            |        |         |      |        |
+| MacOS   |Big Sur 11.6|        |         |      | 15.0   |
 
 # Bug reporting
 
