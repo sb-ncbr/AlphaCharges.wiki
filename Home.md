@@ -12,7 +12,7 @@
 
 # Main Page
 
-The main page allows uploading the chosen structure from AlphaFoldDB. The structure must be defined by its UniProt [UniProt2019] accession number (so-called UniProt code):
+The main page allows uploading the chosen structure from AlphaFoldDB. The structure must be defined by its UniProt [UniProt2019] accession number (so-called UniProt ID or UniProt code):
 
 ![image](https://user-images.githubusercontent.com/58469162/218199163-019e9f89-4764-42b6-af88-c6f3191bb58c.png)
 
@@ -67,7 +67,7 @@ This information consists of the UniProt structure code, its number of atoms, Al
 ![image](https://user-images.githubusercontent.com/58469162/218200140-43d8a667-23ff-4844-be56-c078446ab891.png)
 
 ## Visualization of the structure
-**αCharges** integrates Mol* suite [Sehnal2021] to show the calculated charges. The user can select three charge visualisation modes: 
+**αCharges** integrates Mol* viewer [Sehnal2021] to show the calculated charges. The user can select three charge visualisation modes: 
 
 * **Cartoon** (Figure 1, left), in which the color of individual amino acids is determined by the sum of charges on its atoms. 
 * **Surface** (Figure 1, middle), in which the protein surface is coloured by partial atomic charges of the nearest atom.
