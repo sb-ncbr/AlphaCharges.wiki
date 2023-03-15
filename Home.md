@@ -82,7 +82,7 @@ This information consists of the UniProt structure code, its number of atoms, Al
 
 The redder the colour, the more negative the charge, and the bluer the colour, the more positive the charge. The colouring can be relative (according to the highest absolute value of a computed charge) or absolute (the user can specify the range).
 
-Besides, standard colouring options by structure or pLDDT confidence score) can be used.
+Besides, standard colouring options (by structure or by pLDDT confidence score) can be used.
 
 ## Results download
 
