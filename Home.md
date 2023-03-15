@@ -8,7 +8,7 @@
 
 # Overview
 
-**αCharges** is a web application providing a simple to use interface for calculation of partial atomic charges on protein structures predicted by the AlphaFold2 algorithm [Jumper2021] and deposited in the AlphaFoldDB database [Varadi2022]. The application consists of four pages: Main Page, the Calculation settings page, the Calculation progress page, and the Calculation results page.
+**αCharges** is a web application providing a simple-to-use interface for the calculation of partial atomic charges on protein structures predicted by the AlphaFold2 algorithm [Jumper2021] and deposited in the AlphaFoldDB database [Varadi2022]. The application consists of four pages: Main Page, the Calculation settings page, the Calculation progress page, and the Calculation results page.
 
 # Main Page
 
@@ -59,7 +59,7 @@ It also provides information about the duration of individual steps.
 
 # Calculation results page
 
-This page includes information about the charge calculation process, visualization of the charged structure and download data section.
+This page includes information about the charge calculation process, visualisation of the charged structure and download data section.
 
 ## Information about the charge calculation process
 This information consists of the UniProt structure code, its number of atoms, AlphaFold prediction version and pH. An example of the information is the following:
@@ -69,7 +69,7 @@ This information consists of the UniProt structure code, its number of atoms, Al
 ## Visualization of the structure
 **αCharges** integrates Mol* viewer [Sehnal2021] to show the calculated charges. The user can select three charge visualisation modes: 
 
-* **Cartoon** (Figure 1, left), in which the color of individual amino acids is determined by the sum of charges on its atoms. 
+* **Cartoon** (Figure 1, left), in which the colour of individual amino acids is determined by the sum of charges on its atoms. 
 * **Surface** (Figure 1, middle), in which the protein surface is coloured by partial atomic charges of the nearest atom.
 * **Ball & Stick** (Figure 1, right), in which the individual atoms are coloured according to their partial atomic charges.
 
@@ -80,7 +80,9 @@ This information consists of the UniProt structure code, its number of atoms, Al
 
 > Figure 1: Visualization of PIN5 protein partial atomic charges (UniProt code Q9FFD0): Cartoon mode (left), Surface mode (middle), Ball & Stick mode (right).
 
-The redder the color, the more negative the charge, and the bluer the color, the more positive the charge. The coloring can be relative (according to the highest absolute value of a computed charge) or absolute (the user can specify the range).
+The redder the colour, the more negative the charge, and the bluer the colour, the more positive the charge. The colouring can be relative (according to the highest absolute value of a computed charge) or absolute (the user can specify the range).
+
+Besides, standard colouring options by structure or pLDDT confidence score) can be used.
 
 ## Results download
 
