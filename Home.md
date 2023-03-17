@@ -129,7 +129,7 @@ cmd.spectrum("partial_charge", "blue_white_red", "all", minimum=-1, maximum=1)
 
 # Limitations
 
-* **αCharges** cannot compute charges for AlphaFoldDB structures that contain errors caused by its prediction via the AlphaFold2 algorithm. For example, in the structure with UniProt code Q55GB6, the bond between atoms 269 and 270 goes through an aromatic ring of tyrosin. In this case, **αCharges** reports the following error message:
+* **αCharges** cannot compute charges for AlphaFoldDB structures that contain errors caused by its prediction via the AlphaFold2 algorithm. For example, in the structure with UniProt code [Q8RWZ6](https://alphafold.ebi.ac.uk/entry/Q8RWZ6), histidine203 is wrongly predicted. In this case, **αCharges** reports the following error message:
 
 ![Screenshot from 2023-02-16 16-13-39](https://user-images.githubusercontent.com/58469162/219407174-3406daf1-290c-493e-87ab-bef2441fdb4f.png)
 
