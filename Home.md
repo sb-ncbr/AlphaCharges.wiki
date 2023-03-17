@@ -16,8 +16,8 @@ The main page allows uploading the chosen structure from AlphaFoldDB. The struct
 
 ![image](https://user-images.githubusercontent.com/58469162/218199163-019e9f89-4764-42b6-af88-c6f3191bb58c.png)
 
-The UniProt codes of the proteins can be obtained directly from AlphaFoldDB. Here, you can search for your protein, gene, or organism. Examples of UniProt codes, which are accepted by **αCharges**: A0A159JYF7, Q96247, F4HT52, or C0SV66. Using UniProt entry name (e.g., A0A159JYF7_9DIPT, AUX1_ARATH, F4HT52_ARATH) or UniProt accession number with identification of fragments (e.g., Q8WZ42-F1, Q8WZ42-F2) is not supported by 
-**αCharges**.
+The UniProt codes of the proteins can be obtained directly from AlphaFoldDB. Here, you can search for your protein, gene, or organism. Examples of UniProt codes, which are accepted by **αCharges**: A0A159JYF7, Q96247, F4HT52, or C0SV66. Using UniProt entry name (e.g. A0A159JYF7_9DIPT, AUX1_ARATH, F4HT52_ARATH) or UniProt accession number with identification of fragments (e.g. Q8WZ42-F1, Q8WZ42-F2) is not supported by 
+**αCharges**. An alternative option is AlpfaFold DB Identifier (e.g. AF-L8BU87-F1).
 
 By clicking on the “Calculate charges” button, the computation of charges starts using the default settings (i.e., physiological pH 7.2 and AlphaFoldDB version 4). The user is redirected to the Calculation progress page.
 
@@ -82,7 +82,7 @@ This information consists of the UniProt structure code, its number of atoms, Al
 
 The redder the colour, the more negative the charge, and the bluer the colour, the more positive the charge. The colouring can be relative (according to the highest absolute value of a computed charge) or absolute (the user can specify the range).
 
-Besides, standard colouring options can be used, e.g., by structure or by AlphaFold model confidence (according [pLDDT score](https://alphafold.ebi.ac.uk/faq#faq-5)).
+Besides, standard colouring options can be used: structure and AlphaFold model confidence (according [pLDDT score](https://alphafold.ebi.ac.uk/faq#faq-5)).
 
 ## Results download
 
