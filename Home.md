@@ -129,10 +129,10 @@ cmd.spectrum("partial_charge", "blue_white_red", "all", minimum=-1, maximum=1)
 
 # Limitations
 
-* **αCharges** cannot compute charges for AlphaFoldDB structures that contain errors caused by its prediction via the AlphaFold2 algorithm. For example, in the structure with UniProt code [Q8RWZ6](https://alphafold.ebi.ac.uk/entry/Q8RWZ6), histidine203 is wrongly predicted. In this case, **αCharges** reports the following error message:
+* **αCharges** cannot compute charges for AlphaFoldDB structures that contain errors caused by its prediction via the AlphaFold2 algorithm. For example, in the structure with UniProt code [Q8RWZ6](https://alphafold.ebi.ac.uk/entry/Q8RWZ6), histidine residue (203) is wrongly predicted. In this case, **αCharges** reports the following error message:
 
 ![image](https://user-images.githubusercontent.com/22612824/225869170-f2dbc110-e703-430e-ae45-07e95be11955.png)
-* **αCharges** cannot compute charges for structures that PROPKA3 wrongly protonates (e.g., the protonation produces carbon with five hydrogens bonded to it). The solution to these errors is now in process (see this [GitHub issue](https://github.com/Electrostatics/pdb2pqr/issues/304)). In this case, **αCharges** reports the same error message as in the previous case.
+* **αCharges** cannot compute charges for structures that PROPKA3 wrongly protonates (e.g., the protonation produces carbon with five hydrogens bonded to it). The solution to these errors is now in process (see this [GitHub issue](https://github.com/Electrostatics/pdb2pqr/issues/304)).
 
 # Browser compatibility
 
