@@ -91,14 +91,14 @@ The ”Download charges and protonated structure” button allows the user to do
 * **PDB** file contains coordinates of the protonated structure in PDB format.
 * **mmCIF** file contains coordinates of the protonated protein in mmCIF format and calculated charges. In particular, it defines the following categories:
 
-```text
-partial_atomic_charges_meta.id         # id of the charges (e.g. 1)
-partial_atomic_charges_meta.type       # type of the charges
-partial_atomic_charges_meta.method     # calculation method
+```
+_sb_ncbr_partial_atomic_charges_meta.id         # id of the charges (e.g. 1)
+_sb_ncbr_partial_atomic_charges_meta.type       # type of the charges (optional, e.g. 'empirical')
+_sb_ncbr_partial_atomic_charges_meta.method     # calculation method name (e.g. 'QEq')
 
-partial_atomic_charges.type_id         # id of the charges (e.g. 1)
-partial_atomic_charges.atom_id         # atom id
-partial_atomic_charges.charge          # partial atomic charge
+_sb_ncbr_partial_atomic_charges.type_id         # id of the charges (pointer to _sb_ncbr_partial_atomic_charges_meta.id)
+_sb_ncbr_partial_atomic_charges.atom_id         # atom id (pointer to _atom_site.id)
+_sb_ncbr_partial_atomic_charges.charge          # partial atomic charge 
 ```
 
 * **TXT** file contains charges of atoms present in the protonated structure. Individual values are separated by spaces. The charges are ordered by indices of the atoms for which they were computed.
