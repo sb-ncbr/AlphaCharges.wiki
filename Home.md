@@ -94,7 +94,7 @@ The ”Download charges and protonated structure” button allows the user to do
 ```
 _sb_ncbr_partial_atomic_charges_meta.id         # id of the charges (e.g. 1)
 _sb_ncbr_partial_atomic_charges_meta.type       # type of the charges (optional, e.g. 'empirical')
-_sb_ncbr_partial_atomic_charges_meta.method     # calculation method name (e.g. 'QEq')
+_sb_ncbr_partial_atomic_charges_meta.method     # calculation method name (e.g. 'QEq', 'SQE+qp/Schindler 2021 (PUB_pept)')
 
 _sb_ncbr_partial_atomic_charges.type_id         # id of the charges (pointer to _sb_ncbr_partial_atomic_charges_meta.id)
 _sb_ncbr_partial_atomic_charges.atom_id         # atom id (pointer to _atom_site.id)
